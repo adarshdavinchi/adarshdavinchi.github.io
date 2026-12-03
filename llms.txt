@@ -1,27 +1,36 @@
 # TrainMate
 
-> India's first verified travel companion platform for train passengers.
+> Verified Co-Traveler Network & Smart Companion for Indian Railways.
 
-TrainMate is a free Android app that helps Indian Railways passengers find verified co-travelers on the same train. Users can chat securely in-app, split cab fares at stations, coordinate seat swaps, track PNR status, and make lasting friendships — all without sharing personal contact details. Built for the 8+ billion annual Indian Railways passengers.
+TrainMate is a free Android app and web platform that helps Indian Railways passengers meet PNR-verified co-travelers on their train or shared route, chat privately in-app without leaking personal phone numbers, toggle 1-Tap Privacy Mode anytime, and access 24/7 TrainMate AI and live PNR/coach utilities.
 
 ## Core Features
-- Verified passenger matching via PNR confirmation
-- Secure encrypted in-app chat (no phone number sharing)
-- Cab fare splitting coordination at stations
-- Real-time PNR status tracking with platform & coach updates
-- Gamified trust system with profile badges and reputation points
-- Works on all Indian Railways trains: Rajdhani, Shatabdi, Duronto, Express, and more
+- PNR-verified co-traveler discovery on the same train or route by shared interests
+- Private encrypted in-app chat (zero phone number or seat leakage)
+- 1-Tap Privacy Mode (stealth discoverability without continuous GPS tracking)
+- 24/7 TrainMate AI Copilot for IRCTC rules, Tatkal timing, station food & Railway Helpline 139 SOS
+- Family Watchlist & Auto PNR Waitlist / Chart-Prep Alerts
+- Complementary Rail Tools: Coach Position Finder (3,019+ verified rakes), Live Vacant Berths, Train Seat Finder, and Refund Calculator
 
 ## Links
 - [Homepage](https://trainmate.in/)
+- [Live PNR Status & Waitlist Tracker](https://trainmate.in/pnr-status)
+- [Live Vacant Berths & Current Booking](https://trainmate.in/vacant-berths)
+- [Coach Position & Rake Layout Finder](https://trainmate.in/train-coach)
+- [Train Seat & Berth Map Finder](https://trainmate.in/train-seat-finder)
+- [IRCTC Ticket Refund Calculator](https://trainmate.in/train-ticket-refund-calculator)
 - [About TrainMate](https://trainmate.in/about)
 - [Contact & Support](https://trainmate.in/contact)
-- [Blog](https://trainmate.in/blog)
+- [Blog & Guides](https://trainmate.in/blog)
 - [Privacy Policy](https://trainmate.in/privacy-policy)
 - [Terms of Service](https://trainmate.in/terms)
 - [Download on Google Play](https://play.google.com/store/apps/details?id=com.adarshdavinchi.trainmate)
 
 ## Blog Articles
+- [IRCTC Waitlist Rules & Auto PNR Tracking Guide](https://trainmate.in/blog/irctc-waitlist-rules-and-auto-tracking-guide)
+- [Train Chart Preparation & Live Vacant Berths Guide](https://trainmate.in/blog/train-chart-vacant-berths-guide)
+- [IRCTC Train Ticket Cancellation & Refund Rules Guide](https://trainmate.in/blog/train-ticket-cancellation-and-refund-rules-guide)
+- [Indian Railways Seat Layouts & Berth Types Guide](https://trainmate.in/blog/train-seat-layouts-and-berth-types-guide)
 - [Tatkal Ticket Booking: Rules, Timings, Charges & Confirmation Hacks](https://trainmate.in/blog/tatkal-ticket-booking-guide)
 - [Vande Bharat Express Complete Guide: Routes, Food Menu, Luggage & Seat Rules](https://trainmate.in/blog/vande-bharat-express-guide)
 - [How to Survive & Enjoy a 24-Hour Train Journey](https://trainmate.in/blog/long-train-journey-timepass-guide)
