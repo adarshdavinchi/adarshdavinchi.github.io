@@ -9,6 +9,9 @@ Disallow: /profile/
 Disallow: /feedback
 Disallow: /admin
 Disallow: /trip/
+Disallow: /trips
+Disallow: /(tabs)/
+Disallow: /_sitemap
 
 # AI Search Engine Crawlers — allow public pages
 User-agent: OAI-SearchBot
@@ -21,6 +24,9 @@ Disallow: /profile/
 Disallow: /feedback
 Disallow: /admin
 Disallow: /trip/
+Disallow: /trips
+Disallow: /(tabs)/
+Disallow: /_sitemap
 
 User-agent: ChatGPT-User
 Allow: /
@@ -32,6 +38,9 @@ Disallow: /profile/
 Disallow: /feedback
 Disallow: /admin
 Disallow: /trip/
+Disallow: /trips
+Disallow: /(tabs)/
+Disallow: /_sitemap
 
 User-agent: ClaudeBot
 Allow: /
@@ -43,6 +52,9 @@ Disallow: /profile/
 Disallow: /feedback
 Disallow: /admin
 Disallow: /trip/
+Disallow: /trips
+Disallow: /(tabs)/
+Disallow: /_sitemap
 
 User-agent: Anthropic-ai
 Allow: /
@@ -54,6 +66,9 @@ Disallow: /profile/
 Disallow: /feedback
 Disallow: /admin
 Disallow: /trip/
+Disallow: /trips
+Disallow: /(tabs)/
+Disallow: /_sitemap
 
 User-agent: PerplexityBot
 Allow: /
@@ -65,6 +80,9 @@ Disallow: /profile/
 Disallow: /feedback
 Disallow: /admin
 Disallow: /trip/
+Disallow: /trips
+Disallow: /(tabs)/
+Disallow: /_sitemap
 
 User-agent: Google-Extended
 Allow: /
@@ -76,5 +94,8 @@ Disallow: /profile/
 Disallow: /feedback
 Disallow: /admin
 Disallow: /trip/
+Disallow: /trips
+Disallow: /(tabs)/
+Disallow: /_sitemap
 
 Sitemap: https://trainmate.in/sitemap.xml
