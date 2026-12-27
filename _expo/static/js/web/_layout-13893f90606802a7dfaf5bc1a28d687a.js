@@ -1,3 +1,0 @@
-__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return o}});var n=r(d[0]),t=r(d[1]),c=r(d[2]);function o(){const o=(0,n.c)(1);let s;return o[0]===Symbol.for("react.memo_cache_sentinel")?(s=(0,c.jsxs)(t.Stack,{screenOptions:{headerShown:!1},children:[(0,c.jsx)(t.Stack.Screen,{name:"index"}),(0,c.jsx)(t.Stack.Screen,{name:"profile"}),(0,c.jsx)(t.Stack.Screen,{name:"interests"}),(0,c.jsx)(t.Stack.Screen,{name:"photo"})]}),o[0]=s):s=o[0],s}},3564,[3667,452,2]);
-//# sourceMappingURL=/_expo/static/js/web/_layout-13893f90606802a7dfaf5bc1a28d687a.js.map
-//# debugId=dea99c7b-525c-4a59-8b40-2461710e4150
