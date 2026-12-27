@@ -1,0 +1,3 @@
+__d(function(g,r,i,a,m,_e,d){"use strict";Object.defineProperty(_e,'__esModule',{value:!0}),Object.defineProperty(_e,"default",{enumerable:!0,get:function(){return o}});var e=r(d[0]);r(d[1]);var t,n=r(d[2]),u=(t=n)&&t.__esModule?t:{default:t},c=r(d[3]);function o(){const t=(0,e.c)(1);let n;return t[0]===Symbol.for("react.memo_cache_sentinel")?(n=(0,c.jsx)(u.default,{trainNumberOverride:"12951"}),t[0]=n):n=t[0],n}},3583,[3667,21,3577,2]);
+//# sourceMappingURL=/_expo/static/js/web/12951-03a248386540e46d48f40a0512f7c051.js.map
+//# debugId=34843150-5371-4835-8a6a-cb06cc517c66
